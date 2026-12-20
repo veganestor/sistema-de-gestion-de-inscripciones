@@ -1,0 +1,6 @@
+{
+  "name": "Sistema Multianual de Inscripciones — Escuela Secundaria",
+  "description": "Sistema permanente de gestión de inscripciones escolares multianual con oferta educativa configurable por ciclo lectivo, historial integral de alumnos y exportación a Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
